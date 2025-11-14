@@ -1,0 +1,8 @@
+body { background:#0b1220; color:#e6eef8; font-family: system-ui,Segoe UI,Roboto,Arial; margin:0; padding:24px; }
+.wrap { max-width:1000px; margin:0 auto; }
+h1 { color:#6ee7b7; margin-bottom:10px; }
+.controls { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+#filter { padding:8px 10px; border-radius:6px; border:1px solid #2b3642; background:#0f1724; color:#e6eef8; }
+button { padding:8px 12px; border-radius:6px; border:none; background:#2563eb; color:white; cursor:pointer; }
+#status { margin-left:12px; color:#94a3b8; font-size:0.9rem; }
+.log { background:#071018; border:1px solid #12202b; padding:12px; border-radius:8px; font-family: monospace; height:520px; overflow:auto; white-space:pre-wrap; color:#7fffd4; }
